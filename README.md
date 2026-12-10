@@ -1,2 +1,3 @@
 # cardo-pm-releases
-Cardo PM Desktop update files (no source code)
+
+Update files for Cardo PM Desktop (test builds). No source code here. The app lives in the private repo mrjkthomas/cardo-pm-desktop.
